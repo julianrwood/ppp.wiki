@@ -10,4 +10,6 @@ You're basically ready to start working!
 
 This currently is a basic file management system that has the ability to open your most recent Maya and Nuke files for a specified shot. There will be future updates to support many other things, once the Maya tools are complete there will be a new menu available for setting frame ranges, versioning up and many other things.
 
-Things you can do to customize your experience. If you have your own tool menus that you'd like to import, you can hack them into the pipeline fairly easily. so check that out. You can also edit your templates. I currently use a non-commercial version of Nuke for learning, you will simply need to delete the flags in the Pipeline_ui_03.py script to get your stuff to open.
+For setting up the custom Maya menus you'll need to drag the userSetup.py file  here "\ppp\Pipeline\config\maya" into your maya scripts folder
+
+I currently use a non-commercial version of Nuke for learning, you will simply need to delete the flags in the Pipeline_ui_03.py script to get your stuff to open.
